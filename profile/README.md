@@ -1,6 +1,6 @@
 ## thinkwright
 
-Research and experiments in AI, agentic systems, and developer tooling.
+Research and experiments in AI, agentic systems, developer tooling, digital signal processing, music, and visualization.
 
 **[agent-evals](https://github.com/thinkwright/agent-evals)** — Overlap analysis, boundary testing, and metacognitive scoring for LLM coding agents.
 
